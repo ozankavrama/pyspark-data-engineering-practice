@@ -19,5 +19,5 @@ The goal is to demonstrate clean PySpark transformations, containerized environm
 ## Tech Stack
 - **Engine:** PySpark 3.5.0
 - **Infrastructure:** Docker & Docker Compose
-- **Testing:** Pytest (Unit testing for transformation logic)
-- **CI/CD** GitHub Actions (Automated test execution on every push)
+- **Testing:** Pytest
+- **CI/CD:** GitHub Actions

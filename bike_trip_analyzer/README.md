@@ -8,6 +8,7 @@ A PySpark solution to analyze Chicago's Divvy bike sharing dataset. This project
 - Top 3 stations for the last 14 days of the dataset.
 - Gender and age based trip duration comparisons.
 
-## Execution
+## How To Run
+Ensure you have Docker installed, then run with a single command:
 ```bash
 docker compose up --build run
