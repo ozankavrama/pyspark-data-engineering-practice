@@ -1,0 +1,27 @@
+name: CI Pipeline
+
+on:
+    push:
+        branches: [main]
+    pull_request:
+        branches: [main]
+
+jobs:
+    test_pipelines:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Checkout Mode
+              uses: actions/checkout@v3
+
+            - name: Test Bike Trip Analyzer
+              run: |
+                cd bike_trip_analyzer
+                docker compose up --build test
+                docker compose down
+
+            - name: Test HDD Failure Analyzer
+              run: |
+                cd hdd_failure_analyzer
+                docker compose up --build test
+                docker compose down

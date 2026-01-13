@@ -1,0 +1,17 @@
+version: "3.9"
+services:
+    test:
+      image: "bike_trip_analyzer"
+      build: .
+      volumes:
+        - .:/app
+      command: python3 -m pytest
+    run:
+      image: "bike_trip_analyzer"
+      build: .
+      volumes:
+        - .:/app
+      command: /spark/bin/spark-submit main.py
+      depends_on:
+        test:
+          condition: service_completed_successfully
